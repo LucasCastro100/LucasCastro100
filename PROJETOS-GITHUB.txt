@@ -114,7 +114,7 @@ RC Studio (código privado)
 LinkedIn Toolkit
   Código: https://github.com/LucasCastro100/linkedin
   Tecnologias: Markdown
-  Guias e textos prontos para montar um bom perfil no LinkedIn, do título às
+  Passo a passo e textos prontos para cada parte do perfil, do título às
   experiências.
 
 Prospectar
@@ -127,7 +127,7 @@ Prospectar
 All Agend
   Código: https://github.com/LucasCastro100/all-agend
   Tecnologias: TypeScript, React, Next.js
-  Projeto de estudo para reservar horários pela internet.
+  Projeto de estudo: a pessoa escolhe o horário e faz a reserva.
 
 --------------------------------------------------------------------------------
 ESTUDOS

@@ -17,24 +17,22 @@ Uberaba, MG · Brasil
 
 ## Sobre
 
-Desenvolvo sites, sistemas e automações. Também trabalho com análise de dados, IA e robótica educacional.
-
 Sou desenvolvedor full stack. Crio sites, sistemas de gestão e plataformas online, da tela ao banco de dados.
 
 Faço automações que cadastram dados, geram relatórios, enviam mensagens no WhatsApp e conectam um sistema ao outro. Com dados e IA, monto painéis de resultados e assistentes que leem e escrevem documentos.
 
 Também sou orientador pedagógico. Ensino professores a programar com Lego, Arduino e Tinkercad e ajudo na organização do Torneio Brasil de Robótica.
 
+Disponível para vagas, projetos e parcerias.
+
 **O que uso no dia a dia**
 
 | Área | Tecnologias |
 |---|---|
 | Frontend | React, Next.js, TypeScript, Tailwind CSS |
-| Backend & APIs | Node.js, NestJS, Laravel, Python, REST APIs |
-| Infra & Automação | Docker, Nginx, CI/CD, n8n, automação de fluxos |
-| Maker & Hardware | Prototipagem, Arduino, Corte a Laser, Impressão 3D |
-
-Disponível para vagas, projetos e parcerias.
+| Backend e APIs | Node.js, NestJS, Laravel, Python, REST APIs |
+| Servidores e automação | Docker, Nginx, CI/CD, n8n, automação de fluxos |
+| Robótica e prototipagem | Prototipagem, Arduino, Corte a Laser, Impressão 3D |
 
 ---
 
@@ -61,10 +59,10 @@ Disponível para vagas, projetos e parcerias.
 | **register-students** | Robô que cadastra alunos a partir de uma planilha | Python 3, Selenium, pandas, python-dotenv | [Código](https://github.com/LucasCastro100/register-students) |
 | **Style Hub** | Bibliotecas de interface para testar antes de usar | Next.js 16, React, Framer Motion, Tailwind CSS | [Código](https://github.com/LucasCastro100/style-hub) |
 | **App Finanças** | Controle de gastos com gráficos | Next.js, React, TypeScript, shadcn/ui | [Código](https://github.com/LucasCastro100/app-financas) |
-| **RC Studio** | Site institucional de estúdio de produção musical | WordPress, Elementor, PHP, MySQL | [Site](https://rcstudio.com.br) |
-| **LinkedIn Toolkit** | Guias e checklists de otimização de perfil | Markdown | [Código](https://github.com/LucasCastro100/linkedin) |
+| **RC Studio** | Site de um estúdio de produção musical | WordPress, Elementor, PHP, MySQL | [Site](https://rcstudio.com.br) |
+| **LinkedIn Toolkit** | Guias para montar um bom perfil no LinkedIn | Markdown | [Código](https://github.com/LucasCastro100/linkedin) |
 | **Prospectar** | Encontra empresas sem site no Google Maps | Next.js 16, TypeScript, Prisma 7, SQLite | [Código](https://github.com/LucasCastro100/prospectar) |
-| **All Agend** | Projeto de agendamento | TypeScript, React, Next.js | [Código](https://github.com/LucasCastro100/all-agend) |
+| **All Agend** | Reserva de horários pela internet | TypeScript, React, Next.js | [Código](https://github.com/LucasCastro100/all-agend) |
 
 ### Estudos
 
@@ -88,7 +86,7 @@ Sites, sistemas e landing pages para clientes, do começo à publicação.
 - Clubset: videomakers trocam e vendem serviços e equipamentos entre si.
 - Neuro Comunicação: cursos online de PNL, com pagamento pelo site e certificado em PDF.
 - Control School: organiza escolas, turmas e alunos e faz sozinho o cadastro que antes era digitado.
-- Automações com n8n: ligam um sistema ao outro e acabam com tarefas repetitivas.
+- Automações com n8n: passam os dados de um sistema para o outro sem ninguém digitar.
 
 **Orientador Pedagógico**, Zoom Education For Life (fev/2021 – atual)  
 Visito escolas e ensino professores a programar com Lego, Matata, Arduino e Tinkercad.
