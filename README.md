@@ -17,15 +17,15 @@ Uberaba, MG · Brasil
 
 ## Sobre
 
-Desenvolvo sites e sistemas de ponta a ponta, automatizo processos, analiso dados e uso IA para transformar problemas de negócio em produtos digitais. Também oriento professores em tecnologia e robótica nas escolas.
+Faço sites e sistemas sob medida, automatizo o trabalho repetitivo e ajudo professores a levar a robótica para a sala de aula.
 
-Dev Full Stack com atuação em sites, sistemas, automações, análise de dados, IA e tecnologia educacional, do design do banco e das APIs ao frontend e à infraestrutura.
+Trabalho com sites e sistemas desde 2018. Cuido do projeto inteiro: telas, banco de dados, integrações e publicação.
 
-Minha trajetória une engenharia de software e cultura maker: robótica, ecossistemas LEGO, Arduino e fabricação digital. Essa mistura me ajuda a traduzir problemas complexos em arquiteturas simples, escaláveis e usáveis.
+Também sou orientador pedagógico. Visito escolas, ensino professores a programar com Lego e Arduino e participo da organização do Torneio Brasil de Robótica.
 
-No desenvolvimento de software, atuo de ponta a ponta: do design do banco de dados e APIs ao frontend responsivo, automações de processos e infraestrutura.
+Explicar tecnologia para quem não é da área faz parte do meu trabalho. Por isso faço telas simples, que dá para usar sem manual.
 
-**O que construo e utilizo no dia a dia**
+**O que uso no dia a dia**
 
 | Área | Tecnologias |
 |---|---|
@@ -34,7 +34,7 @@ No desenvolvimento de software, atuo de ponta a ponta: do design do banco de dad
 | Infra & Automação | Docker, Nginx, CI/CD, n8n, automação de fluxos |
 | Maker & Hardware | Prototipagem, Arduino, Corte a Laser, Impressão 3D |
 
-Aberto a conexões, novos projetos e trocas sobre engenharia de software, automação e educação tecnológica.
+Tem um projeto ou uma ideia? Me chama.
 
 ---
 
@@ -44,26 +44,26 @@ Aberto a conexões, novos projetos e trocas sobre engenharia de software, automa
 
 | Projeto | O que é | Tecnologias | Acesso |
 |---|---|---|---|
-| **Ideias.dev.br** | Plataforma de gestão para torneios de robótica e fisioterapia | Laravel 13, Livewire 3, Jetstream, Tailwind CSS | Código privado |
-| **Clubset** | Permutas e troca de serviços para videomakers | Laravel 13, React 19, Inertia.js, TypeScript | [Site](https://clubset.com.br/) |
-| **Control School** | Gestão das escolas atendidas pela empresa, com cadastro automatizado | Next.js 16, React 19, TypeScript, Tailwind CSS | [Site](https://control-school.ideiasdev.tech/) |
-| **Neuro Comunicação Brasil** | Plataforma de cursos EAD de PNL com certificados | Laravel 11, Blade, Alpine.js, Tailwind CSS 3 | [Site](https://neurocomunicacaobrasil.com.br) |
-| **DataFi** | Gestão de clientes integrada a WhatsApp, Meta e Google | Next.js, React, TypeScript, Tailwind CSS | [Site](https://datafi.com.br/) |
-| **ICM: Painel e Automações** | Gestão de membros, presença e mensagens | FastAPI, SQLModel, PostgreSQL, Next.js 15 | [Site](https://icm.ideiasdev.tech/dashboard) |
-| **Hospital Blog** | Portal hospitalar com editor de blocos | NestJS 11, Prisma 6, PostgreSQL, Next.js 16 | [Site](https://projeto-hospital.ideiasdev.tech/), [Código](https://github.com/LucasCastro100/hospital-blog) |
+| **IdeiasDev** | Sistemas para torneios de robótica, clínicas e pequenos negócios | Laravel 13, Livewire 3, Jetstream, Tailwind CSS | Código privado |
+| **Clubset** | Onde videomakers trocam serviços e equipamentos | Laravel 13, React 19, Inertia.js, TypeScript | [Site](https://clubset.com.br/) |
+| **Control School** | Escolas, turmas e alunos organizados, com cadastro automático | Next.js 16, React 19, TypeScript, Tailwind CSS | [Site](https://control-school.ideiasdev.tech/) |
+| **Neuro Comunicação Brasil** | Cursos online de PNL, com certificado | Laravel 11, Blade, Alpine.js, Tailwind CSS 3 | [Site](https://neurocomunicacaobrasil.com.br) |
+| **DataFi** | Resultado dos anúncios de cada cliente em um só lugar | Next.js, React, TypeScript, Tailwind CSS | [Site](https://datafi.com.br/) |
+| **ICM: Painel e Automações** | Membros, presença e mensagens no WhatsApp | FastAPI, SQLModel, PostgreSQL, Next.js 15 | [Site](https://icm.ideiasdev.tech/dashboard) |
+| **Hospital Blog** | Portal de notícias para hospital, fácil de editar | NestJS 11, Prisma 6, PostgreSQL, Next.js 16 | [Site](https://projeto-hospital.ideiasdev.tech/), [Código](https://github.com/LucasCastro100/hospital-blog) |
 
 ### Outros
 
 | Projeto | O que é | Tecnologias | Acesso |
 |---|---|---|---|
-| **OdontoPro** | SaaS para clínicas odontológicas | Next.js 16, React 19, Prisma 7, PostgreSQL | [Código](https://github.com/LucasCastro100/odontopro) |
-| **Calendário Unificado** | Agendas externas unificadas em uma só visão | Laravel 12, Sanctum, Socialite (OAuth), Next.js 16 | [Código](https://github.com/LucasCastro100/calendario-unificado) |
-| **register-students** | Automação de cadastro em paralelo com Selenium | Python 3, Selenium, pandas, python-dotenv | [Código](https://github.com/LucasCastro100/register-students) |
-| **Style Hub** | Hub de bibliotecas UI com sandbox de componentes | Next.js 16, React, Framer Motion, Tailwind CSS | [Código](https://github.com/LucasCastro100/style-hub) |
-| **App Finanças** | Gestão financeira pessoal com gráficos | Next.js, React, TypeScript, shadcn/ui | [Código](https://github.com/LucasCastro100/app-financas) |
+| **OdontoPro** | Agenda e serviços para clínicas odontológicas | Next.js 16, React 19, Prisma 7, PostgreSQL | [Código](https://github.com/LucasCastro100/odontopro) |
+| **Calendário Unificado** | Todas as suas agendas em uma tela | Laravel 12, Sanctum, Socialite (OAuth), Next.js 16 | [Código](https://github.com/LucasCastro100/calendario-unificado) |
+| **register-students** | Robô que cadastra alunos a partir de uma planilha | Python 3, Selenium, pandas, python-dotenv | [Código](https://github.com/LucasCastro100/register-students) |
+| **Style Hub** | Bibliotecas de interface para testar antes de usar | Next.js 16, React, Framer Motion, Tailwind CSS | [Código](https://github.com/LucasCastro100/style-hub) |
+| **App Finanças** | Controle de gastos com gráficos | Next.js, React, TypeScript, shadcn/ui | [Código](https://github.com/LucasCastro100/app-financas) |
 | **RC Studio** | Site institucional de estúdio de produção musical | WordPress, Elementor, PHP, MySQL | [Site](https://rcstudio.com.br) |
 | **LinkedIn Toolkit** | Guias e checklists de otimização de perfil | Markdown | [Código](https://github.com/LucasCastro100/linkedin) |
-| **Prospectar** | Prospecção local de clientes no Google Maps | Next.js 16, TypeScript, Prisma 7, SQLite | [Código](https://github.com/LucasCastro100/prospectar) |
+| **Prospectar** | Encontra empresas sem site no Google Maps | Next.js 16, TypeScript, Prisma 7, SQLite | [Código](https://github.com/LucasCastro100/prospectar) |
 | **All Agend** | Projeto de agendamento | TypeScript, React, Next.js | [Código](https://github.com/LucasCastro100/all-agend) |
 
 ### Estudos
@@ -81,26 +81,26 @@ Descrição completa de cada um no [portfólio](https://portfolio-lucas-oliveira
 ## Experiência
 
 **Desenvolvedor Full-Stack**, Frella (mar/2020 – atual)  
-Desenvolvimento de sistemas, sites e landing pages para clientes, atuando de ponta a ponta.
+Sites, sistemas e landing pages para clientes, do começo à publicação.
 
-- Arquitetura do SaaS IdeiasDev: 5 sistemas de gestão num único codebase Laravel/Livewire, com foco em torneios de robótica (cronograma, notas e telão) e gestão de fisioterapia.
-- DataFi: app de gestão de marketing, com dashboards de métricas de campanhas (Meta e Google), relatórios por cliente e integração com WhatsApp.
-- Clubset: plataforma para videomakers com permutas e troca de serviços, créditos e assinaturas via Stripe (2FA e Passkeys).
-- Neuro Comunicação: plataforma de cursos EAD focada em PNL, com certificados em PDF e checkout via Stripe.
-- Control School: painel das escolas atendidas pela empresa, com automação de cadastro e inserção de dados via web scraping (Playwright).
-- Automações com n8n: fluxos que integram APIs e sistemas internos e eliminam tarefas manuais repetitivas.
+- IdeiasDev: plataforma com 5 sistemas. O principal organiza torneios de robótica, do cronograma ao telão de notas.
+- DataFi: mostra para agências o resultado dos anúncios no Meta e no Google e gera relatórios por cliente.
+- Clubset: videomakers trocam e vendem serviços e equipamentos entre si.
+- Neuro Comunicação: cursos online de PNL, com pagamento pelo site e certificado em PDF.
+- Control School: organiza escolas, turmas e alunos e faz sozinho o cadastro que antes era digitado.
+- Automações com n8n: ligam um sistema ao outro e acabam com tarefas repetitivas.
 
 **Orientador Pedagógico**, Zoom Education For Life (fev/2021 – atual)  
-Orientação de professores em programação com Lego, Matata, Arduino e Tinkercad durante visitas a escolas.
+Visito escolas e ensino professores a programar com Lego, Matata, Arduino e Tinkercad.
 
-- Captação de juízes e feedback no evento Torneio Brasil de Robótica, atuando também na organização do evento e no suporte às equipes.
-- Apoio na construção e programação de robôs nas escolas parceiras.
+- No Torneio Brasil de Robótica, ajudo na organização, convido juízes e dou suporte às equipes.
+- Ajudo as escolas parceiras a montar e programar os robôs.
 
 **Desenvolvedor Full-Stack (Adonis | Angular)**, Candido Sistemas (out/2019 – mar/2020)  
-Desenvolvimento de um SaaS para gestão e controle de empresas utilizando Adonis e Angular.
+Sistema de gestão para empresas, feito com Adonis e Angular.
 
 **Desenvolvedor Full-Stack PHP**, Companhia da Mídia (out/2018 – out/2019)  
-Desenvolvimento de sites com PHP e JavaScript, inserção de conteúdo e campanhas de marketing com Google Ads.
+Sites em PHP e JavaScript, conteúdo e campanhas no Google Ads.
 
 ---
 
