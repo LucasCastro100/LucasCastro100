@@ -17,13 +17,13 @@ Uberaba, MG · Brasil
 
 ## Sobre
 
-Faço sites e sistemas sob medida, automatizo o trabalho repetitivo e ajudo professores a levar a robótica para a sala de aula.
+Desenvolvo sites, sistemas e automações. Também trabalho com análise de dados, IA e robótica educacional.
 
-Trabalho com sites e sistemas desde 2018. Cuido do projeto inteiro: telas, banco de dados, integrações e publicação.
+Sou desenvolvedor full stack. Crio sites, sistemas de gestão e plataformas online, da tela ao banco de dados.
 
-Também sou orientador pedagógico. Visito escolas, ensino professores a programar com Lego e Arduino e participo da organização do Torneio Brasil de Robótica.
+Faço automações que cadastram dados, geram relatórios, enviam mensagens no WhatsApp e conectam um sistema ao outro. Com dados e IA, monto painéis de resultados e assistentes que leem e escrevem documentos.
 
-Explicar tecnologia para quem não é da área faz parte do meu trabalho. Por isso faço telas simples, que dá para usar sem manual.
+Também sou orientador pedagógico. Ensino professores a programar com Lego, Arduino e Tinkercad e ajudo na organização do Torneio Brasil de Robótica.
 
 **O que uso no dia a dia**
 
@@ -34,7 +34,7 @@ Explicar tecnologia para quem não é da área faz parte do meu trabalho. Por is
 | Infra & Automação | Docker, Nginx, CI/CD, n8n, automação de fluxos |
 | Maker & Hardware | Prototipagem, Arduino, Corte a Laser, Impressão 3D |
 
-Tem um projeto ou uma ideia? Me chama.
+Disponível para vagas, projetos e parcerias.
 
 ---
 
