@@ -2,7 +2,7 @@
 
 # Lucas Henrique de Castro Oliveira
 
-**Engenheiro de Software Full Stack · Automação · Tecnologia Educacional**
+**Dev Full Stack, Automação, Análise de Dados, IA e Orientador Pedagógico**
 
 Uberaba, MG · Brasil
 
@@ -17,9 +17,9 @@ Uberaba, MG · Brasil
 
 ## Sobre
 
-Engenheiro de Software full stack que transforma problemas de negócio em produtos digitais — do banco de dados e das APIs ao frontend, com automações e infraestrutura.
+Desenvolvo sites e sistemas de ponta a ponta, automatizo processos, analiso dados e uso IA para transformar problemas de negócio em produtos digitais. Também oriento professores em tecnologia e robótica nas escolas.
 
-Engenheiro de Software Full Stack com atuação em produtos digitais, automações e tecnologia educacional — do design do banco e das APIs ao frontend e à infraestrutura.
+Dev Full Stack com atuação em sites, sistemas, automações, análise de dados, IA e tecnologia educacional, do design do banco e das APIs ao frontend e à infraestrutura.
 
 Minha trajetória une engenharia de software e cultura maker: robótica, ecossistemas LEGO, Arduino e fabricação digital. Essa mistura me ajuda a traduzir problemas complexos em arquiteturas simples, escaláveis e usáveis.
 
@@ -38,30 +38,69 @@ Aberto a conexões, novos projetos e trocas sobre engenharia de software, automa
 
 ---
 
-## Projetos em destaque
+## Projetos
 
-| Projeto | O que faz | Stack |
-|---|---|---|
-| Ideias.dev.br 🔒 | Plataforma com 5 sistemas de gestão: torneios de robótica (TBR), fisioterapia, financeiro, advocacia e restaurante | Laravel 13, Livewire 3, Jetstream |
-| Clubset 🔒 | Marketplace de permuta e troca de serviços para videomakers | Laravel 13, React, Inertia, Stripe |
-| Control School 🔒 | Gestão escolar com automação de cadastro e web scraping | Next.js 16, Laravel 13, Sanctum, Playwright |
-| [OdontoPro](https://github.com/LucasCastro100/odontopro) | SaaS para clínicas odontológicas (em desenvolvimento) | Next.js 16, Prisma, PostgreSQL, Auth.js |
-| Neuro Comunicação Brasil 🔒 | Plataforma EAD de PNL com certificados em PDF | Laravel 11, Blade, DomPDF, Stripe |
-| [Calendário Unificado](https://github.com/LucasCastro100/calendario-unificado) | Agendas externas unificadas em uma só visão | Laravel 12, Next.js, FullCalendar |
-| [Prospectar](https://github.com/LucasCastro100/prospectar) | Prospecção local de clientes no Google Maps | Next.js, Prisma, Docker, Playwright |
-| [Hospital Blog](https://github.com/LucasCastro100/hospital-blog) | Portal hospitalar com editor de blocos | NestJS, Prisma, Next.js, dnd-kit |
-| ICM 🔒 | Gestão de membros, presença e mensagens | FastAPI, PostgreSQL, Next.js |
-| [Style Hub](https://github.com/LucasCastro100/style-hub) | Hub de bibliotecas UI com sandbox de componentes | Next.js, Framer Motion, shadcn/ui |
-| [App Finanças](https://github.com/LucasCastro100/app-financas) | Gestão financeira pessoal com gráficos | Next.js, Recharts, Zod |
-| [register-students](https://github.com/LucasCastro100/register-students) | Automação de cadastro com cartões de login em PDF | Python, Selenium, pandas |
-| DataFi 🔒 | App de gestão de marketing para agências | Next.js, Recharts, Auth.js |
-| RC Studio 🔒 | Site institucional de estúdio de produção musical | WordPress, Elementor, PHP |
+### Principais
 
-> 🔒 = repositório privado, sem link público de código.
+| Projeto | O que é | Tecnologias | Acesso |
+|---|---|---|---|
+| **Ideias.dev.br** | Plataforma de gestão para torneios de robótica e fisioterapia | Laravel 13, Livewire 3, Jetstream, Tailwind CSS | Código privado |
+| **Clubset** | Permutas e troca de serviços para videomakers | Laravel 13, React 19, Inertia.js, TypeScript | [Site](https://clubset.com.br/) |
+| **Control School** | Gestão das escolas atendidas pela empresa, com cadastro automatizado | Next.js 16, React 19, TypeScript, Tailwind CSS | [Site](https://control-school.ideiasdev.tech/) |
+| **Neuro Comunicação Brasil** | Plataforma de cursos EAD de PNL com certificados | Laravel 11, Blade, Alpine.js, Tailwind CSS 3 | [Site](https://neurocomunicacaobrasil.com.br) |
+| **DataFi** | Gestão de clientes integrada a WhatsApp, Meta e Google | Next.js, React, TypeScript, Tailwind CSS | [Site](https://datafi.com.br/) |
+| **ICM: Painel e Automações** | Gestão de membros, presença e mensagens | FastAPI, SQLModel, PostgreSQL, Next.js 15 | [Site](https://icm.ideiasdev.tech/dashboard) |
+| **Hospital Blog** | Portal hospitalar com editor de blocos | NestJS 11, Prisma 6, PostgreSQL, Next.js 16 | [Site](https://projeto-hospital.ideiasdev.tech/), [Código](https://github.com/LucasCastro100/hospital-blog) |
 
-Estudos e referências — Base Next.js, Cola Componente, pyton, CI/CD Example e Estudos JavaScript — ficam em uma marcação separada no [portfólio](https://portfolio-lucas-oliveira-eight.vercel.app/).
+### Outros
 
-Lista completa com link, tecnologias e descrição: **[PROJETOS-GITHUB.txt](https://github.com/LucasCastro100/LucasCastro100/blob/main/PROJETOS-GITHUB.txt)**
+| Projeto | O que é | Tecnologias | Acesso |
+|---|---|---|---|
+| **OdontoPro** | SaaS para clínicas odontológicas | Next.js 16, React 19, Prisma 7, PostgreSQL | [Código](https://github.com/LucasCastro100/odontopro) |
+| **Calendário Unificado** | Agendas externas unificadas em uma só visão | Laravel 12, Sanctum, Socialite (OAuth), Next.js 16 | [Código](https://github.com/LucasCastro100/calendario-unificado) |
+| **register-students** | Automação de cadastro em paralelo com Selenium | Python 3, Selenium, pandas, python-dotenv | [Código](https://github.com/LucasCastro100/register-students) |
+| **Style Hub** | Hub de bibliotecas UI com sandbox de componentes | Next.js 16, React, Framer Motion, Tailwind CSS | [Código](https://github.com/LucasCastro100/style-hub) |
+| **App Finanças** | Gestão financeira pessoal com gráficos | Next.js, React, TypeScript, shadcn/ui | [Código](https://github.com/LucasCastro100/app-financas) |
+| **RC Studio** | Site institucional de estúdio de produção musical | WordPress, Elementor, PHP, MySQL | [Site](https://rcstudio.com.br) |
+| **LinkedIn Toolkit** | Guias e checklists de otimização de perfil | Markdown | [Código](https://github.com/LucasCastro100/linkedin) |
+| **Prospectar** | Prospecção local de clientes no Google Maps | Next.js 16, TypeScript, Prisma 7, SQLite | [Código](https://github.com/LucasCastro100/prospectar) |
+| **All Agend** | Projeto de agendamento | TypeScript, React, Next.js | [Código](https://github.com/LucasCastro100/all-agend) |
+
+### Estudos
+
+- [Base Next.js](https://github.com/LucasCastro100/base-nextjs): Template base para novos projetos Next.js
+- [Cola Componente](https://github.com/LucasCastro100/cola-componente): Referência de componentes para copiar e colar
+- pyton: Fundamentos de Python organizados por tópico
+- [CI/CD Example](https://github.com/LucasCastro100/b7cicd-example): API REST usada como base do curso de CI/CD
+- [Estudos JavaScript](https://github.com/LucasCastro100/java_script): Anotações e exemplos de bibliotecas frontend
+
+Descrição completa de cada um no [portfólio](https://portfolio-lucas-oliveira-eight.vercel.app/) ou em [PROJETOS-GITHUB.txt](PROJETOS-GITHUB.txt).
+
+---
+
+## Experiência
+
+**Desenvolvedor Full-Stack**, Frella (mar/2020 – atual)  
+Desenvolvimento de sistemas, sites e landing pages para clientes, atuando de ponta a ponta.
+
+- Arquitetura do SaaS IdeiasDev: 5 sistemas de gestão num único codebase Laravel/Livewire, com foco em torneios de robótica (cronograma, notas e telão) e gestão de fisioterapia.
+- DataFi: app de gestão de marketing, com dashboards de métricas de campanhas (Meta e Google), relatórios por cliente e integração com WhatsApp.
+- Clubset: plataforma para videomakers com permutas e troca de serviços, créditos e assinaturas via Stripe (2FA e Passkeys).
+- Neuro Comunicação: plataforma de cursos EAD focada em PNL, com certificados em PDF e checkout via Stripe.
+- Control School: painel das escolas atendidas pela empresa, com automação de cadastro e inserção de dados via web scraping (Playwright).
+- Automações com n8n: fluxos que integram APIs e sistemas internos e eliminam tarefas manuais repetitivas.
+
+**Orientador Pedagógico**, Zoom Education For Life (fev/2021 – atual)  
+Orientação de professores em programação com Lego, Matata, Arduino e Tinkercad durante visitas a escolas.
+
+- Captação de juízes e feedback no evento Torneio Brasil de Robótica, atuando também na organização do evento e no suporte às equipes.
+- Apoio na construção e programação de robôs nas escolas parceiras.
+
+**Desenvolvedor Full-Stack (Adonis | Angular)**, Candido Sistemas (out/2019 – mar/2020)  
+Desenvolvimento de um SaaS para gestão e controle de empresas utilizando Adonis e Angular.
+
+**Desenvolvedor Full-Stack PHP**, Companhia da Mídia (out/2018 – out/2019)  
+Desenvolvimento de sites com PHP e JavaScript, inserção de conteúdo e campanhas de marketing com Google Ads.
 
 ---
 
@@ -89,7 +128,7 @@ Lista completa com link, tecnologias e descrição: **[PROJETOS-GITHUB.txt](http
 
 ## Formação
 
-**UNIUBE — Universidade de Uberaba** · Sistema de Informação
+Sistema de Informação, UNIUBE (Universidade de Uberaba)
 
 ---
 
