@@ -8,12 +8,12 @@ Mesmo conteúdo do portfólio: https://portfolio-lucas-oliveira-eight.vercel.app
 PROJETOS
 --------------------------------------------------------------------------------
 
-Ideias.dev.br
-  Link:  https://github.com/LucasCastro100/ideias_dev
+Ideias.dev.br (privado)
   Site:  https://ideias.dev.br
-  Stack: Laravel 12, Livewire 3, Jetstream, Tailwind CSS, Chart.js, DomPDF, SQLite
-  O que faz: plataforma multi-sistema com módulos de gestão isolados num único
-  codebase, vitrine pública e painel de super admin.
+  Stack: Laravel 13, Livewire 3, Jetstream, Tailwind CSS, Chart.js, DomPDF, SQLite
+  O que faz: plataforma com 5 sistemas de gestão num único codebase. Destaque
+  para torneios de robótica (cronograma, notas, telão e ranking) e fisioterapia;
+  tem ainda financeiro, advocacia e restaurante com delivery.
 
 Clubset (privado)
   Stack: Laravel 13, React 19, Inertia.js, TypeScript, Stripe, Fortify

@@ -42,7 +42,7 @@ Aberto a conexões, novos projetos e trocas sobre engenharia de software, automa
 
 | Projeto | O que faz | Stack |
 |---|---|---|
-| [Ideias.dev.br](https://github.com/LucasCastro100/ideias_dev) | Plataforma multi-sistema com módulos de gestão isolados num único codebase | Laravel 12, Livewire 3, Jetstream |
+| Ideias.dev.br 🔒 | Plataforma com 5 sistemas de gestão: torneios de robótica (TBR), fisioterapia, financeiro, advocacia e restaurante | Laravel 13, Livewire 3, Jetstream |
 | Clubset 🔒 | Marketplace de permuta e troca de serviços para videomakers | Laravel 13, React, Inertia, Stripe |
 | Control School 🔒 | Gestão escolar com automação de cadastro e web scraping | Next.js 16, Laravel 13, Sanctum, Playwright |
 | [OdontoPro](https://github.com/LucasCastro100/odontopro) | SaaS para clínicas odontológicas (em desenvolvimento) | Next.js 16, Prisma, PostgreSQL, Auth.js |
