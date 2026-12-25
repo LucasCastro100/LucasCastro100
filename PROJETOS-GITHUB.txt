@@ -2,21 +2,42 @@
 PROJETOS DE LUCAS HENRIQUE DE CASTRO OLIVEIRA
 ================================================================================
 
-Mesmo conteúdo do portfólio: https://portfolio-lucas-oliveira-eight.vercel.app/
+Mesmo conteúdo do portfólio: https://ideiasdev.tech
 
 --------------------------------------------------------------------------------
 PRINCIPAIS
 --------------------------------------------------------------------------------
 
-IdeiasDev (código privado)
-  Tecnologias: Laravel 13, Livewire 3, Jetstream, Tailwind CSS, Chart.js,
-  DomPDF, SQLite
-  Cinco sistemas em um só lugar. O principal cuida de um torneio de robótica
-  inteiro: monta o cronograma, o juiz dá a nota pelo celular e o resultado
-  aparece no telão. O de fisioterapia guarda pacientes, evolução e pagamentos.
-  Os outros são Financeiro, Advocacia, com assistente de IA, e Restaurante,
-  com cardápio e pedido por QR Code. Dá para instalar no celular como
-  aplicativo.
+TBR: Torneios de Robótica (código privado)
+  Site: https://tbr.ideiasdev.tech/
+  Tecnologias: Python, FastAPI, PostgreSQL, Next.js, TypeScript
+  Organiza um torneio de robótica inteiro: equipes, categorias, salas e
+  cronograma. O juiz dá a nota pelo celular e a classificação aparece no
+  telão. As notas e o ranking saem em PDF.
+
+FisioFit (código privado)
+  Site: https://fisiofit.ideiasdev.tech/
+  Tecnologias: NestJS, Prisma, PostgreSQL, Next.js, TypeScript
+  Agenda, exercícios de cada sessão e evolução do paciente em gráfico, para
+  fisioterapia e academia. Controla planos e pagamentos.
+
+Restaurante e Delivery (código privado)
+  Site: https://restaurante.ideiasdev.tech/
+  Tecnologias: NestJS, Prisma, PostgreSQL, Next.js, TypeScript
+  O cliente pede pelo QR Code e acompanha sem criar conta. A cozinha recebe
+  na hora e o caixa mostra o que entrou e saiu.
+
+Advocacia (código privado)
+  Site: https://advocacia.ideiasdev.tech/
+  Tecnologias: NestJS, Prisma, PostgreSQL, Next.js, TypeScript
+  Processos, agenda e honorários. Conta prazos em dias úteis, com feriados
+  nacionais e recesso.
+
+Financeiro (código privado)
+  Site: https://financeiro.ideiasdev.tech/
+  Tecnologias: NestJS, Prisma, PostgreSQL, Next.js, TypeScript
+  Contas, cartões e metas, com o dinheiro pessoal separado do da empresa.
+  Cuida de parcelas, faturas e previsão do mês.
 
 Clubset (código privado)
   Site: https://clubset.com.br/
@@ -28,7 +49,7 @@ Clubset (código privado)
   etapas.
 
 Control School (código privado)
-  Site: https://control-school.ideiasdev.tech/
+  Site: https://control-school.ideiasdev.tech/sobre
   Tecnologias: Next.js 16, React 19, TypeScript, Tailwind CSS, Laravel 13,
   Sanctum, Playwright, GSAP, React Three Fiber
   Reúne escolas, turmas, horários, materiais e times de robótica. A lista de
@@ -53,15 +74,14 @@ DataFi (código privado)
   integração ao WhatsApp. Faço parte do time que desenvolve o produto.
 
 ICM: Painel e Automações (código privado)
-  Site: https://icm.ideiasdev.tech/dashboard
+  Site: https://icm.ideiasdev.tech/
   Tecnologias: FastAPI, SQLModel, PostgreSQL, Next.js 15, Tailwind CSS,
   Evolution API
   Mostra quem são os membros, quem esteve presente e quem faz aniversário.
   Todo dia, no horário marcado, envia as mensagens pelo WhatsApp sozinho.
 
-Hospital Blog
+Portal para Hospital (código privado)
   Site: https://projeto-hospital.ideiasdev.tech/
-  Código: https://github.com/LucasCastro100/hospital-blog
   Tecnologias: NestJS 11, Prisma 6, PostgreSQL, Next.js 16, React 19, Tailwind
   CSS 4, dnd-kit
   A equipe do hospital monta a página arrastando blocos, sem precisar de
@@ -123,11 +143,6 @@ Prospectar
   Procura empresas por ramo e cidade e separa quem não tem site ou está com
   ele fora do ar. Organiza os contatos em um quadro e abre o WhatsApp com a
   mensagem pronta.
-
-All Agend
-  Código: https://github.com/LucasCastro100/all-agend
-  Tecnologias: TypeScript, React, Next.js
-  Projeto de estudo: a pessoa escolhe o horário e faz a reserva.
 
 --------------------------------------------------------------------------------
 ESTUDOS

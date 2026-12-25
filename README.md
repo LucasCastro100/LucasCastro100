@@ -7,7 +7,7 @@
 Uberaba, MG · Brasil
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-oliveira-38993a202/)
-[![Portfólio](https://img.shields.io/badge/-Portf%C3%B3lio-3B82F6?style=flat-square&logo=google-chrome&logoColor=white)](https://portfolio-lucas-oliveira-eight.vercel.app/)
+[![Portfólio](https://img.shields.io/badge/-Portf%C3%B3lio-3B82F6?style=flat-square&logo=google-chrome&logoColor=white)](https://ideiasdev.tech)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/LucasCastro100)
 [![E-mail](https://img.shields.io/badge/-E--mail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:lucascastro121295@gmail.com)
 
@@ -19,7 +19,7 @@ Uberaba, MG · Brasil
 
 Sou desenvolvedor full stack. Crio sites, sistemas de gestão e plataformas online, da tela ao banco de dados.
 
-Faço automações que cadastram dados, geram relatórios, enviam mensagens no WhatsApp e conectam um sistema ao outro. Com dados e IA, monto painéis de resultados e assistentes que leem e escrevem documentos.
+Faço automações em Python que cadastram dados, coletam informações de sites (web scraping), geram relatórios, enviam mensagens no WhatsApp e conectam um sistema ao outro. Com análise de dados e IA, monto painéis de resultados e assistentes que leem e escrevem documentos.
 
 Também sou orientador pedagógico. Ensino professores a programar com Lego, Arduino e Tinkercad e ajudo na organização do Torneio Brasil de Robótica.
 
@@ -30,8 +30,9 @@ Disponível para vagas, projetos e parcerias.
 | Área | Tecnologias |
 |---|---|
 | Frontend | React, Next.js, TypeScript, Tailwind CSS |
-| Backend e APIs | Node.js, NestJS, Laravel, Python, REST APIs |
-| Servidores e automação | Docker, Nginx, CI/CD, n8n, automação de fluxos |
+| Backend e APIs | Python, FastAPI, Node.js, NestJS, Laravel, REST APIs |
+| Automação e dados | Python, web scraping, análise de dados, Pandas, n8n |
+| Servidores | Docker, Nginx, CI/CD |
 | Robótica e prototipagem | Prototipagem, Arduino, Corte a Laser, Impressão 3D |
 
 ---
@@ -42,13 +43,17 @@ Disponível para vagas, projetos e parcerias.
 
 | Projeto | O que é | Tecnologias | Acesso |
 |---|---|---|---|
-| **IdeiasDev** | Sistemas para torneios de robótica, clínicas e pequenos negócios | Laravel 13, Livewire 3, Jetstream, Tailwind CSS | Código privado |
+| **TBR** | Torneio de robótica inteiro, do cronograma ao telão | Python, FastAPI, PostgreSQL, Next.js | [Site](https://tbr.ideiasdev.tech/) |
+| **FisioFit** | Agenda, treino e evolução para fisioterapia e academia | NestJS, Prisma, PostgreSQL, Next.js | [Site](https://fisiofit.ideiasdev.tech/) |
+| **Restaurante e Delivery** | Cardápio e pedido por QR Code, da mesa à entrega | NestJS, Prisma, PostgreSQL, Next.js | [Site](https://restaurante.ideiasdev.tech/) |
+| **Advocacia** | Processos, prazos em dias úteis e honorários | NestJS, Prisma, PostgreSQL, Next.js | [Site](https://advocacia.ideiasdev.tech/) |
+| **Financeiro** | O dinheiro da casa e o da empresa, sem misturar | NestJS, Prisma, PostgreSQL, Next.js | [Site](https://financeiro.ideiasdev.tech/) |
 | **Clubset** | Onde videomakers trocam serviços e equipamentos | Laravel 13, React 19, Inertia.js, TypeScript | [Site](https://clubset.com.br/) |
-| **Control School** | Escolas, turmas e alunos organizados, com cadastro automático | Next.js 16, React 19, TypeScript, Tailwind CSS | [Site](https://control-school.ideiasdev.tech/) |
+| **Control School** | Escolas, turmas e alunos organizados, com cadastro automático | Next.js 16, React 19, TypeScript, Tailwind CSS | [Site](https://control-school.ideiasdev.tech/sobre) |
 | **Neuro Comunicação Brasil** | Cursos online de PNL, com certificado | Laravel 11, Blade, Alpine.js, Tailwind CSS 3 | [Site](https://neurocomunicacaobrasil.com.br) |
 | **DataFi** | Resultado dos anúncios de cada cliente em um só lugar | Next.js, React, TypeScript, Tailwind CSS | [Site](https://datafi.com.br/) |
-| **ICM: Painel e Automações** | Membros, presença e mensagens no WhatsApp | FastAPI, SQLModel, PostgreSQL, Next.js 15 | [Site](https://icm.ideiasdev.tech/dashboard) |
-| **Hospital Blog** | Portal de notícias para hospital, fácil de editar | NestJS 11, Prisma 6, PostgreSQL, Next.js 16 | [Site](https://projeto-hospital.ideiasdev.tech/), [Código](https://github.com/LucasCastro100/hospital-blog) |
+| **ICM: Painel e Automações** | Membros, presença e mensagens no WhatsApp | FastAPI, SQLModel, PostgreSQL, Next.js 15 | [Site](https://icm.ideiasdev.tech/) |
+| **Portal para Hospital** | Portal de notícias para hospital, fácil de editar | NestJS 11, Prisma 6, PostgreSQL, Next.js 16 | [Site](https://projeto-hospital.ideiasdev.tech/) |
 
 ### Outros
 
@@ -62,7 +67,6 @@ Disponível para vagas, projetos e parcerias.
 | **RC Studio** | Site de um estúdio de produção musical | WordPress, Elementor, PHP, MySQL | [Site](https://rcstudio.com.br) |
 | **LinkedIn Toolkit** | Guias para montar um bom perfil no LinkedIn | Markdown | [Código](https://github.com/LucasCastro100/linkedin) |
 | **Prospectar** | Encontra empresas sem site no Google Maps | Next.js 16, TypeScript, Prisma 7, SQLite | [Código](https://github.com/LucasCastro100/prospectar) |
-| **All Agend** | Reserva de horários pela internet | TypeScript, React, Next.js | [Código](https://github.com/LucasCastro100/all-agend) |
 
 ### Estudos
 
@@ -72,7 +76,7 @@ Disponível para vagas, projetos e parcerias.
 - [CI/CD Example](https://github.com/LucasCastro100/b7cicd-example): API REST usada como base do curso de CI/CD
 - [Estudos JavaScript](https://github.com/LucasCastro100/java_script): Anotações e exemplos de bibliotecas frontend
 
-Descrição completa de cada um no [portfólio](https://portfolio-lucas-oliveira-eight.vercel.app/) ou em [PROJETOS-GITHUB.txt](PROJETOS-GITHUB.txt).
+Descrição completa de cada um no [portfólio](https://ideiasdev.tech) ou em [PROJETOS-GITHUB.txt](PROJETOS-GITHUB.txt).
 
 ---
 
@@ -81,7 +85,8 @@ Descrição completa de cada um no [portfólio](https://portfolio-lucas-oliveira
 **Desenvolvedor Full-Stack**, Frella (mar/2020 – atual)  
 Sites, sistemas e landing pages para clientes, do começo à publicação.
 
-- IdeiasDev: plataforma com 5 sistemas. O principal organiza torneios de robótica, do cronograma ao telão de notas.
+- Sistemas próprios no ar: TBR, FisioFit, Restaurante, Advocacia, Financeiro e o portal para hospital.
+- ICM: membros e presença de igreja, com mensagens automáticas no WhatsApp.
 - DataFi: mostra para agências o resultado dos anúncios no Meta e no Google e gera relatórios por cliente.
 - Clubset: videomakers trocam e vendem serviços e equipamentos entre si.
 - Neuro Comunicação: cursos online de PNL, com pagamento pelo site e certificado em PDF.
@@ -104,10 +109,11 @@ Sites em PHP e JavaScript, conteúdo e campanhas no Google Ads.
 
 ## Tech Stack
 
-**Automation**
+**Automação e dados**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-000?style=flat-square&logo=n8n&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
 **Frontend**
 ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js&logoColor=white)
@@ -117,6 +123,9 @@ Sites em PHP e JavaScript, conteúdo e campanhas no Google Ads.
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
 
 **Backend**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000?style=flat-square&logo=flask&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Livewire](https://img.shields.io/badge/Livewire-4E56A6?style=flat-square&logo=livewire&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
@@ -135,7 +144,7 @@ Sistema de Informação, UNIUBE (Universidade de Uberaba)
 - **E-mail:** [lucascastro121295@gmail.com](mailto:lucascastro121295@gmail.com)
 - **LinkedIn:** [lucas-oliveira-38993a202](https://www.linkedin.com/in/lucas-oliveira-38993a202/)
 - **WhatsApp:** [+55 (34) 99153-5839](https://wa.me/5534991535839)
-- **Portfólio:** [portfolio-lucas-oliveira-eight.vercel.app](https://portfolio-lucas-oliveira-eight.vercel.app/)
+- **Portfólio:** [ideiasdev.tech](https://ideiasdev.tech)
 
 ---
 
